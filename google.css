@@ -1,0 +1,244 @@
+body {
+    font-family: .montserrat-<uniquifier> font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    margin: 0;
+    background-color: grey;
+    margin-bottom: 60px;
+
+}
+
+.title-bar {
+    background-color: gray;
+    height: 60px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+}
+
+.search-bar {
+    background-color: grey;
+    height: 290px;
+    width: 100%;
+    flex: 1;
+}
+
+.lower-area {
+    background-color: grey;
+    height: 186px;
+    width: 100%;
+    flex: 1;
+}
+
+.grey-area {
+    background-color: grey;
+    height: 241px;
+    width: 100%;
+    flex: 1;
+}
+
+.bottom-area {
+    background-color: rgb(27, 26, 29);
+    height: 50px;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bottom-box{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.linker {
+    text-decoration: none;
+    color: white;
+    padding: 1rem 0.8rem 1rem 0.8rem;
+    opacity: 0.8;
+    display: flex;
+    align-items: center;
+}
+
+.linker:hover {
+    opacity: 1;
+    cursor: pointer;
+}
+
+.linker:active {
+    opacity: 1;
+    cursor: pointer;
+    background-color: blueviolet;
+}
+
+.side-linker {
+    text-decoration: none;
+    color: white;
+    padding: 1rem 0.8rem 1rem 0.8rem;
+    opacity: 0.8;
+}
+
+.side-linker:hover {
+    cursor: pointer;
+    opacity: 1;
+}
+
+.side-linker:active {
+    cursor: pointer;
+    opacity: 1;
+    background-color: blueviolet;
+}
+
+.left-links {
+    display: flex;
+    gap: 12px;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+}
+
+.menu {
+    height: 30px;
+    width: 30px;
+    margin-left: 1rem;
+    cursor: pointer;
+}
+
+.menu:hover {
+    cursor: pointer;
+    background-color: rgb(206, 252, 252);
+}
+
+.menu:active {
+    cursor: pointer;
+    background-color: rgb(252, 206, 251);
+}
+
+.profile {
+    height: 30px;
+    width: 30px;
+    margin-left: 1rem;
+    cursor: pointer;
+    border-radius: 50%;
+    margin-right: 1rem;
+}
+
+.profile:hover {
+    cursor: pointer;
+    background-color: rgb(206, 252, 252);
+}
+
+.profile:active {
+    cursor: pointer;
+    background-color: rgb(252, 206, 251);
+}
+
+.logo1 {
+    height: 200px;
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 4rem 25rem 4rem 24rem;
+}
+
+.logo1:hover {
+    cursor: pointer;
+    background-color: aqua;
+    box-shadow: 0 1px 6px rgba(32, 33, 36, .28);
+}
+
+.search-box {
+    height: 50px;
+    width: 600px;
+    display: flex;
+    align-items: center;
+    border-radius: 30px;
+    border: 1px solid #dcdcdc;
+    padding: 0 15px;
+    margin: 2rem 20rem;
+    background-color: white;
+}
+
+.search-box:hover {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, .28);
+}
+
+.text {
+    flex: 1;
+    outline: none;
+    font-size: 16p;
+    border: none;
+}
+
+.fa-solid {
+    cursor: pointer;
+    color: grey;
+    margin: 0 10px;
+}
+.fa-solid:hover{
+    cursor: pointer;
+    color: black;
+}
+.fa-solid:active{
+    cursor: pointer;
+    color: black;
+    background-color: aliceblue;
+}
+.buttons {
+    display: flex;
+    gap: 1rem;
+    margin-left: 29rem;
+    margin-top: 2rem;
+}
+
+button {
+    height: 35px;
+    width: 150px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: rgb(132, 206, 206);
+}
+
+button:active {
+    cursor: pointer;
+    background-color: rgb(176, 132, 206);
+}
+
+.grey-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bottom-area a{
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    margin: 0 10px;
+}
+.bottom-area a:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.bottom-area a:active{
+    cursor: pointer;
+    text-decoration: underline;
+    background-color: blanchedalmond;
+}
